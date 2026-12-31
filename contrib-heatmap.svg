@@ -754,7 +754,7 @@
     </rect>
   </g>
   <g>
-    <rect x="278" y="121" width="11" height="11" rx="2" fill="#39d353" opacity="0">
+    <rect x="278" y="121" width="11" height="11" rx="2" fill="#26a641" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.315s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.315s" fill="freeze" additive="sum" />
     </rect>
@@ -773,7 +773,7 @@
   </g>
   <text x="292" y="57" class="label-text">May</text>
   <g>
-    <rect x="292" y="65" width="11" height="11" rx="2" fill="#39d353" opacity="0">
+    <rect x="292" y="65" width="11" height="11" rx="2" fill="#26a641" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.27s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.27s" fill="freeze" additive="sum" />
     </rect>
@@ -875,13 +875,13 @@
     </rect>
   </g>
   <g>
-    <rect x="320" y="107" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="320" y="107" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.345s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.345s" fill="freeze" additive="sum" />
     </rect>
   </g>
   <g>
-    <rect x="320" y="121" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="320" y="121" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.36s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.36s" fill="freeze" additive="sum" />
     </rect>
@@ -1243,7 +1243,7 @@
     </rect>
   </g>
   <g>
-    <rect x="446" y="79" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="446" y="79" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.45s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.45s" fill="freeze" additive="sum" />
     </rect>
@@ -1436,7 +1436,7 @@
     </rect>
   </g>
   <g>
-    <rect x="502" y="135" width="11" height="11" rx="2" fill="#26a641" opacity="0">
+    <rect x="502" y="135" width="11" height="11" rx="2" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.57s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.57s" fill="freeze" additive="sum" />
     </rect>
@@ -1533,7 +1533,7 @@
   </g>
   <text x="544" y="57" class="label-text">Sep</text>
   <g>
-    <rect x="544" y="65" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="544" y="65" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.54s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.54s" fill="freeze" additive="sum" />
     </rect>
@@ -1587,7 +1587,7 @@
     </rect>
   </g>
   <g>
-    <rect x="558" y="93" width="11" height="11" rx="2" fill="#26a641" opacity="0">
+    <rect x="558" y="93" width="11" height="11" rx="2" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.585s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.585s" fill="freeze" additive="sum" />
     </rect>
@@ -1599,7 +1599,7 @@
     </rect>
   </g>
   <g>
-    <rect x="558" y="121" width="11" height="11" rx="2" fill="#26a641" opacity="0">
+    <rect x="558" y="121" width="11" height="11" rx="2" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.615s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.615s" fill="freeze" additive="sum" />
     </rect>
@@ -1756,7 +1756,7 @@
     </rect>
   </g>
   <g>
-    <rect x="614" y="93" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="614" y="93" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.645s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.645s" fill="freeze" additive="sum" />
     </rect>
@@ -1768,7 +1768,7 @@
     </rect>
   </g>
   <g>
-    <rect x="614" y="121" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="614" y="121" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.675s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.675s" fill="freeze" additive="sum" />
     </rect>
@@ -1907,7 +1907,7 @@
     </rect>
   </g>
   <g>
-    <rect x="656" y="149" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="656" y="149" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.75s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.75s" fill="freeze" additive="sum" />
     </rect>
@@ -2045,7 +2045,7 @@
     </rect>
   </g>
   <g>
-    <rect x="712" y="79" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="712" y="79" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.735s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.735s" fill="freeze" additive="sum" />
     </rect>
@@ -2057,7 +2057,7 @@
     </rect>
   </g>
   <g>
-    <rect x="712" y="107" width="11" height="11" rx="2" fill="#26a641" opacity="0">
+    <rect x="712" y="107" width="11" height="11" rx="2" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.765s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.765s" fill="freeze" additive="sum" />
     </rect>
@@ -2088,7 +2088,7 @@
     </rect>
   </g>
   <g>
-    <rect x="726" y="79" width="11" height="11" rx="2" fill="#26a641" opacity="0">
+    <rect x="726" y="79" width="11" height="11" rx="2" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.75s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.75s" fill="freeze" additive="sum" />
     </rect>
@@ -2124,7 +2124,7 @@
     </rect>
   </g>
   <g>
-    <rect x="740" y="65" width="11" height="11" rx="2" fill="#006d32" opacity="0">
+    <rect x="740" y="65" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.75s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.75s" fill="freeze" additive="sum" />
     </rect>
@@ -2226,14 +2226,20 @@
     </rect>
   </g>
   <g>
-    <rect x="768" y="107" width="11" height="11" rx="2" fill="#161b22" opacity="0">
+    <rect x="768" y="107" width="11" height="11" rx="2" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.825s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.825s" fill="freeze" additive="sum" />
     </rect>
   </g>
+  <g>
+    <rect x="768" y="121" width="11" height="11" rx="2" fill="#39d353" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.84s" fill="freeze" />
+      <animateTransform attributeName="transform" type="translate" from="-4,-4" to="0,0" dur="0.25s" begin="0.84s" fill="freeze" additive="sum" />
+    </rect>
+  </g>
   <text x="25" y="185" class="stats-text">
-    Total Contributions: <tspan class="stats-highlight">920</tspan>  |  
-    Current Streak: <tspan class="stats-highlight">15 days</tspan>  |  
+    Total Contributions: <tspan class="stats-highlight">955</tspan>  |  
+    Current Streak: <tspan class="stats-highlight">17 days</tspan>  |  
     Longest Streak: <tspan class="stats-highlight">149 days</tspan>
   </text>
   <g>
